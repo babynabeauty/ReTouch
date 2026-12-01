@@ -10,6 +10,12 @@ This repository contains the training code for the main XHand experiment.
 We will publicly release the trained ReTouch checkpoints and the full XHT-Dataset, which contains 900 real-world
 demonstrations across seven tasks.
 
+## Release checklist
+
+- [x] Release the training code
+- [ ] Release the trained ReTouch checkpoints
+- [ ] Release the full XHT-Dataset
+
 ## Overview
 
 ![ReTouch overview showing tactile patch encoding, recovery from slip, and the seven XHT-Dataset tasks](figures/intro.png)
